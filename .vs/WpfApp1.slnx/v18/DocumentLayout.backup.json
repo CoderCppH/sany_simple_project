@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\mainmenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainmenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\core.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\core_sqlite\\dbcontextsqliteex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\core_sqlite\\dbcontextsqliteex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\core_sqlite\\models\\personmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\core_sqlite\\models\\personmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|c:\\users\\pargev\\source\\repos\\wpfapp1\\wpfapp1\\config\\loginconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7605DAD6-FF29-68CC-A841-EC859FB1D9DB}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\config\\loginconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T12:42:29.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainMenu.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainMenu.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainMenu.xaml.cs",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainMenu.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainMenu.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:26:21.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwDwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:26:40.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBContextSQLiteEx.cs",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\core_sqlite\\DBContextSQLiteEx.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\core_sqlite\\DBContextSQLiteEx.cs",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\core_sqlite\\DBContextSQLiteEx.cs",
+              "RelativeToolTip": "WpfApp1\\core_sqlite\\DBContextSQLiteEx.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wCAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:14:49.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonModel.cs",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\core_sqlite\\Models\\PersonModel.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\core_sqlite\\Models\\PersonModel.cs",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\core_sqlite\\Models\\PersonModel.cs",
+              "RelativeToolTip": "WpfApp1\\core_sqlite\\Models\\PersonModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:16:56.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Core.cs",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\Core.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Core.cs",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\Core.cs",
+              "RelativeToolTip": "WpfApp1\\Core.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:30:14.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainMenu.xaml",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainMenu.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\MainMenu.xaml",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\MainMenu.xaml",
+              "RelativeToolTip": "WpfApp1\\MainMenu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T16:42:48.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginConfig.cs",
+              "DocumentMoniker": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\Config\\LoginConfig.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Config\\LoginConfig.cs",
+              "ToolTip": "C:\\Users\\pargev\\source\\repos\\WpfApp1\\WpfApp1\\Config\\LoginConfig.cs",
+              "RelativeToolTip": "WpfApp1\\Config\\LoginConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:25:32.52Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
